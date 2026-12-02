@@ -1,5 +1,4 @@
-Not sure what to write here
-
+There is a not very secret link on this page
 ---
 
 # Markdown formatting
@@ -15,4 +14,4 @@ Not sure what to write here
 
 `inline code`
 
-[not very secret page](./playgta6.md)
+[![not very secret page](https://www.colorhexa.com/ffffff.png)](./playgta6.md)
