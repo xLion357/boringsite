@@ -15,4 +15,4 @@ There is a not very secret link on this page
 
 `inline code`
 
-[![not very secret page](https://www.colorhexa.com/ffffff.png)](./playgta6.md)
+[![not very secret page](https://www.colorhexa.com/ffffff.png)](./playgta6)
