@@ -12,4 +12,4 @@ Not sure what to write here
 2. Two
 3. Three
 
-'inline code'
+`inline code`
